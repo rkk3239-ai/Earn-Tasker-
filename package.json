@@ -1,0 +1,19 @@
+{
+  "name": "telegram-miniapp-admin-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Telegram Mini App Admin Panel (Users, Withdrawals, Referrals, Tasks, Settings)",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "NODE_ENV=production node server.js",
+    "seed": "node scripts/seed.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.5.3",
+    "morgan": "^1.10.0",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
